@@ -1,0 +1,10 @@
+# Verbatim copies of third-party pages, cached locally so the build is reproducible
+# without re-hitting anyone's server. Not redistributed here — build/02_build_cop.py
+# fetches them on demand when they're absent.
+build/raw/cop/*.html
+
+# macOS
+.DS_Store
+
+# Local Claude Code settings
+.claude/settings.local.json
